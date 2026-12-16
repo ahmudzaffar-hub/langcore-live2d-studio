@@ -1,4 +1,4 @@
-# New Character Compatibility Checklist
+[ ]# New Character Compatibility Checklist
 
 [简体中文](./CHARACTER_COMPATIBILITY_CHECKLIST.md) · **English** · [日本語](./CHARACTER_COMPATIBILITY_CHECKLIST.ja.md) · [한국어](./CHARACTER_COMPATIBILITY_CHECKLIST.ko.md)
 
