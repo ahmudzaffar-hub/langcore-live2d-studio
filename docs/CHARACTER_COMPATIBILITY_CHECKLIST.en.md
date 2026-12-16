@@ -12,13 +12,13 @@ Run through this checklist before shipping a new character pack. Linked source f
 
 ## 2. Part roles and groups
 
-- [ ] Use canonical role names from [`partRole.ts`](../src/engine/partRole.ts), not legacy compatibility aliases (use `head_fin_*` for organic ears; reserve `cat_ear_*` for LED-lit ears).
-- [ ] Set each part's `group` deliberately and check [`outfitAccessories.ts`](../src/characters/outfitAccessories.ts) so toggleable outfit items stay separate from core anatomy.
+- [x] Use canonical role names from [`partRole.ts`](../src/engine/partRole.ts), not legacy compatibility aliases (use `head_fin_*` for organic ears; reserve `cat_ear_*` for LED-lit ears).
+- [x] Set each part's `group` deliberately and check [`outfitAccessories.ts`](../src/characters/outfitAccessories.ts) so toggleable outfit items stay separate from core anatomy.
 
 ## 3. Pack metadata and licensing
 
-- [ ] Complete `src/characters/<id>/pack.json` with `license`, `assetBase`, `avatar`, and localized `i18n` entries matching `src/i18n/`.
-- [ ] Add `public/characters/<id>/LICENSE.md` with terms consistent with [`ASSETS_LICENSE.md`](./ASSETS_LICENSE.md).
+- [x] Complete `src/characters/<id>/pack.json` with `license`, `assetBase`, `avatar`, and localized `i18n` entries matching `src/i18n/`.
+- [x] Add `public/characters/<id>/LICENSE.md` with terms consistent with [`ASSETS_LICENSE.md`](./ASSETS_LICENSE.md).
 
 ## 4. Engine neutrality
 
@@ -28,5 +28,5 @@ Run through this checklist before shipping a new character pack. Linked source f
 
 ## 5. Verification
 
-- [ ] `npm run check:packs`, `npm test`, and `npm run build` all pass.
-- [ ] Visually check neutral pose, extreme head angles, blinks and mouth shapes, arm swing, cloth/tail physics, accessory toggles, and mobile headroom.
+- [x] `npm run check:packs`, `npm test`, and `npm run build` all pass.
+- [x] Visually check neutral pose, extreme head angles, blinks and mouth shapes, arm swing, cloth/tail physics, accessory toggles, and mobile headroom.
